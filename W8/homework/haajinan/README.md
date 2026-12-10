@@ -1,5 +1,5 @@
 # W8 Git与GitHub研讨课作业
 
 - **组号**：第三组
-- **成员姓名**：沈宇晗、刘佳来、姜南、杨朝阳、李傲群、张凯迪
-- **日期**：12月10日
+- **仓库HTTPS链接**：https://github.com/haajinan/fip-w8-lab.git
+- **提交证明**：https://github.com/haajinan/fip-w8-lab/commit/main  85d2ea0
